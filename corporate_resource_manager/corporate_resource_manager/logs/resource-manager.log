@@ -1,0 +1,4853 @@
+2025-08-18 00:08:07 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /auth/login
+2025-08-18 00:08:07 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing POST /auth/login
+2025-08-18 00:08:07 [http-nio-8080-exec-6] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter -
+				Set SecurityContextHolder to anonymous SecurityContext
+2025-08-18 00:08:07 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured POST /auth/login
+2025-08-18 00:08:07 [http-nio-8080-exec-6] INFO  c.c.r.controller.AuthController -
+				REST request to login user with email: deeps@gmail.com
+2025-08-18 00:08:07 [http-nio-8080-exec-6] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Attempting login for email: deeps@gmail.com
+2025-08-18 00:08:07 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:08:07 [http-nio-8080-exec-6] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Successfully logged in user: deeps@gmail.com
+2025-08-18 00:08:07 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources/available
+2025-08-18 00:08:07 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources/available
+2025-08-18 00:08:07 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:08:07 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources/available
+2025-08-18 00:08:07 [http-nio-8080-exec-8] INFO  c.c.r.controller.ResourceController -
+				REST request to get all available resources
+2025-08-18 00:08:07 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all available resources
+2025-08-18 00:08:07 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.total_count>r1_0.allocated_count
+2025-08-18 00:13:53 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /auth/login
+2025-08-18 00:13:53 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing POST /auth/login
+2025-08-18 00:13:53 [http-nio-8080-exec-1] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter -
+				Set SecurityContextHolder to anonymous SecurityContext
+2025-08-18 00:13:53 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured POST /auth/login
+2025-08-18 00:13:53 [http-nio-8080-exec-1] INFO  c.c.r.controller.AuthController -
+				REST request to login user with email: admin@company.com
+2025-08-18 00:13:53 [http-nio-8080-exec-1] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Attempting login for email: admin@company.com
+2025-08-18 00:13:53 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:13:53 [http-nio-8080-exec-1] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Successfully logged in user: admin@company.com
+2025-08-18 00:13:53 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:13:53 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:13:53 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-7] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:13:53 [http-nio-8080-exec-6] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:13:53 [http-nio-8080-exec-9] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:13:53 [http-nio-8080-exec-7] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:13:53 [http-nio-8080-exec-6] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:13:53 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:13:53 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:13:53 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:13:53 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:13:53 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:13:53 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:13:53 [http-nio-8080-exec-6] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier -
+				Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-08-18 00:13:53 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:13:53 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:13:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:15:08 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1000
+2025-08-18 00:15:08 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1000
+2025-08-18 00:15:08 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:15:08 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1000
+2025-08-18 00:15:08 [http-nio-8080-exec-3] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:15:08 [http-nio-8080-exec-3] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:15:08 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:15:47 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:15:47 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:15:47 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:15:47 [http-nio-8080-exec-1] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:15:47 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:15:47 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-10] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:15:47 [http-nio-8080-exec-2] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:15:47 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:15:47 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:15:47 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:15:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:15:47 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:15:47 [http-nio-8080-exec-5] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:15:47 [http-nio-8080-exec-5] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:15:47 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:15:47 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:16:14 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-2] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:16:14 [http-nio-8080-exec-8] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:16:14 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:16:14 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:16:14 [http-nio-8080-exec-9] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:16:14 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:16:14 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:16:14 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:16:14 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:16:14 [http-nio-8080-exec-1] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:16:14 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:16:14 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:16:14 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:16:19 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1000
+2025-08-18 00:16:19 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1000
+2025-08-18 00:16:19 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:16:19 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1000
+2025-08-18 00:16:19 [http-nio-8080-exec-5] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:16:19 [http-nio-8080-exec-5] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:16:19 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:27 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources
+2025-08-18 00:17:27 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing POST /resources
+2025-08-18 00:17:27 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:27 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured POST /resources
+2025-08-18 00:17:27 [http-nio-8080-exec-2] INFO  c.c.r.controller.ResourceController -
+				REST request to create resource: Meeting room 1
+2025-08-18 00:17:27 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Creating resource: Meeting room 1 of type: INFRASTRUCTURE
+2025-08-18 00:17:27 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Successfully created resource with ID: 7e53c9a1-565f-4761-9788-512924691ab2
+2025-08-18 00:17:27 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    insert 
+    into
+        resources
+        (allocated_count, comments, created_at, resource_name, resource_type, total_count, updated_at, resource_id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2025-08-18 00:17:29 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1000
+2025-08-18 00:17:29 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1000
+2025-08-18 00:17:29 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:29 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1000
+2025-08-18 00:17:29 [http-nio-8080-exec-1] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:17:29 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:17:29 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:56 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:56 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:56 [http-nio-8080-exec-3] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:56 [http-nio-8080-exec-3] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:56 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:56 [http-nio-8080-exec-4] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:56 [http-nio-8080-exec-2] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:56 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:17:56 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:56 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:17:56 [http-nio-8080-exec-4] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:56 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:17:56 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:17:56 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:17:56 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:17:58 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:58 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-1] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:58 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:58 [http-nio-8080-exec-9] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:58 [http-nio-8080-exec-5] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:58 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:58 [http-nio-8080-exec-5] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:58 [http-nio-8080-exec-10] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:58 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:58 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:58 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:17:58 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:17:58 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:17:58 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:17:58 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:59 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:59 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:17:59 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:17:59 [http-nio-8080-exec-2] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:17:59 [http-nio-8080-exec-6] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:59 [http-nio-8080-exec-7] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:59 [http-nio-8080-exec-3] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:59 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:17:59 [http-nio-8080-exec-6] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:59 [http-nio-8080-exec-3] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:59 [http-nio-8080-exec-7] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:17:59 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:59 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:17:59 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:17:59 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:17:59 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:17:59 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:00 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:00 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-5] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:00 [http-nio-8080-exec-4] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:00 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:00 [http-nio-8080-exec-5] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:00 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:00 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:00 [http-nio-8080-exec-4] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:00 [http-nio-8080-exec-9] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:00 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:00 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:00 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:00 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:00 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:00 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:00 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:04 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:04 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:04 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:04 [http-nio-8080-exec-4] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:04 [http-nio-8080-exec-10] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:04 [http-nio-8080-exec-9] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:04 [http-nio-8080-exec-2] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:04 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:04 [http-nio-8080-exec-4] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:04 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:04 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:04 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:04 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:04 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:04 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:04 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:04 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:08 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:08 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:08 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:08 [http-nio-8080-exec-1] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:08 [http-nio-8080-exec-3] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:08 [http-nio-8080-exec-5] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:08 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:08 [http-nio-8080-exec-3] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:08 [http-nio-8080-exec-5] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:08 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:08 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:08 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:08 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:08 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:08 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:08 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:08 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:09 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:09 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:09 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:09 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-7] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:09 [http-nio-8080-exec-7] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:09 [http-nio-8080-exec-10] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:09 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:09 [http-nio-8080-exec-6] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:09 [http-nio-8080-exec-6] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:09 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:09 [http-nio-8080-exec-9] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:09 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:09 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:09 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:09 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:09 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:09 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:10 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:10 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:10 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:10 [http-nio-8080-exec-7] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:10 [http-nio-8080-exec-10] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:10 [http-nio-8080-exec-1] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:10 [http-nio-8080-exec-7] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:10 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:10 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:10 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:10 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:10 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:10 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:10 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:10 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:10 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:10 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:30 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1000
+2025-08-18 00:18:30 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1000
+2025-08-18 00:18:30 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:30 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1000
+2025-08-18 00:18:30 [http-nio-8080-exec-9] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:18:30 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:18:30 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:35 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:35 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:35 [http-nio-8080-exec-5] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:35 [http-nio-8080-exec-5] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:35 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:35 [http-nio-8080-exec-7] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:35 [http-nio-8080-exec-7] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:35 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:35 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:35 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:35 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:35 [http-nio-8080-exec-1] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:35 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:35 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:35 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:37 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1000
+2025-08-18 00:18:37 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1000
+2025-08-18 00:18:37 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:37 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1000
+2025-08-18 00:18:37 [http-nio-8080-exec-9] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:18:37 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:18:37 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:47 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:47 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-2] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:47 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:47 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:47 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:47 [http-nio-8080-exec-7] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:47 [http-nio-8080-exec-1] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:47 [http-nio-8080-exec-1] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:47 [http-nio-8080-exec-7] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:47 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:47 [http-nio-8080-exec-8] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:47 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:47 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:47 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:47 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:47 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:50 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:50 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:50 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-6] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:50 [http-nio-8080-exec-4] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:50 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:50 [http-nio-8080-exec-4] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:50 [http-nio-8080-exec-6] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:50 [http-nio-8080-exec-10] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:50 [http-nio-8080-exec-9] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:50 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:50 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:50 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:50 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:50 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:50 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:50 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:50 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:53 [http-nio-8080-exec-5] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /feedback?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /feedback?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:53 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:53 [http-nio-8080-exec-3] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:53 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:53 [http-nio-8080-exec-3] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests/status/PENDING?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-10] INFO  c.c.r.controller.RequestController -
+				REST request to get requests by status: PENDING
+2025-08-18 00:18:53 [http-nio-8080-exec-8] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:53 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching requests with status: PENDING
+2025-08-18 00:18:53 [http-nio-8080-exec-8] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:53 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /feedback?page=0&size=1
+2025-08-18 00:18:53 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.resource_id) 
+    from
+        resources r1_0
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.status=? 
+    fetch
+        first ? rows only
+2025-08-18 00:18:53 [http-nio-8080-exec-6] INFO  c.c.r.controller.FeedbackController -
+				REST request to get all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:53 [http-nio-8080-exec-6] INFO  c.c.r.s.impl.FeedbackServiceImpl -
+				Fetching all feedback with pagination: Page request [number: 0, size 1, sort: UNSORTED]
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:53 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:18:53 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        count(f1_0.feedback_id) 
+    from
+        feedback f1_0
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0 
+    where
+        r1_0.status=?
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:18:53 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        count(r1_0.request_id) 
+    from
+        requests r1_0
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:18:53 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:18:54 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources?page=0&size=1000
+2025-08-18 00:18:54 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources?page=0&size=1000
+2025-08-18 00:18:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:18:54 [http-nio-8080-exec-9] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources?page=0&size=1000
+2025-08-18 00:18:54 [http-nio-8080-exec-9] INFO  c.c.r.controller.ResourceController -
+				REST request to get all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:18:54 [http-nio-8080-exec-9] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all resources with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:18:54 [http-nio-8080-exec-9] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:21:14 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /auth/login
+2025-08-18 00:21:14 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing POST /auth/login
+2025-08-18 00:21:14 [http-nio-8080-exec-6] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter -
+				Set SecurityContextHolder to anonymous SecurityContext
+2025-08-18 00:21:14 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Secured POST /auth/login
+2025-08-18 00:21:14 [http-nio-8080-exec-6] INFO  c.c.r.controller.AuthController -
+				REST request to login user with email: manager@company.com
+2025-08-18 00:21:14 [http-nio-8080-exec-6] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Attempting login for email: manager@company.com
+2025-08-18 00:21:14 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:21:14 [http-nio-8080-exec-6] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Successfully logged in user: manager@company.com
+2025-08-18 00:21:19 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing POST /auth/login
+2025-08-18 00:21:19 [http-nio-8080-exec-10] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter -
+				Set SecurityContextHolder to anonymous SecurityContext
+2025-08-18 00:21:19 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured POST /auth/login
+2025-08-18 00:21:19 [http-nio-8080-exec-10] INFO  c.c.r.controller.AuthController -
+				REST request to login user with email: manager@company.com
+2025-08-18 00:21:19 [http-nio-8080-exec-10] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Attempting login for email: manager@company.com
+2025-08-18 00:21:19 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:21:19 [http-nio-8080-exec-10] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Successfully logged in user: manager@company.com
+2025-08-18 00:21:19 [http-nio-8080-exec-8] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests?page=0&size=1000
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /requests?page=0&size=1000
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /requests?page=0&size=1000
+2025-08-18 00:21:19 [http-nio-8080-exec-4] INFO  c.c.r.controller.RequestController -
+				REST request to get all requests with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:21:19 [http-nio-8080-exec-4] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Fetching all requests with pagination: Page request [number: 0, size 1000, sort: UNSORTED]
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:21:19 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:23:33 [http-nio-8080-exec-1] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /requests/5843192c-e5ca-4245-9645-c961feea1452/status?status=APPROVED
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Securing PATCH /requests/5843192c-e5ca-4245-9645-c961feea1452/status?status=APPROVED
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG o.s.security.web.FilterChainProxy -
+				Secured PATCH /requests/5843192c-e5ca-4245-9645-c961feea1452/status?status=APPROVED
+2025-08-18 00:23:33 [http-nio-8080-exec-2] INFO  c.c.r.controller.RequestController -
+				REST request to update request 5843192c-e5ca-4245-9645-c961feea1452 to status: APPROVED
+2025-08-18 00:23:33 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Updating request ID: 5843192c-e5ca-4245-9645-c961feea1452 to status: APPROVED
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.request_id,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.employee_id,
+        r1_0.request_duration_end,
+        r1_0.request_duration_start,
+        r1_0.requested_at,
+        r1_0.requested_by,
+        r1_0.resource_id,
+        r1_0.status,
+        r1_0.updated_at 
+    from
+        requests r1_0 
+    where
+        r1_0.request_id=?
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        f1_0.feedback_id,
+        f1_0.comments,
+        f1_0.feedback_at,
+        f1_0.request_id 
+    from
+        feedback f1_0 
+    where
+        f1_0.request_id=?
+2025-08-18 00:23:33 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Updating resource allocation for ID: b05e77b4-40c7-409b-b001-85ec7ec87878 with change: 1
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.resource_id=?
+2025-08-18 00:23:33 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Successfully updated resource allocation for ID: b05e77b4-40c7-409b-b001-85ec7ec87878 to 2
+2025-08-18 00:23:33 [http-nio-8080-exec-2] INFO  c.c.r.s.impl.RequestServiceImpl -
+				Successfully updated request ID: 5843192c-e5ca-4245-9645-c961feea1452 to status: APPROVED
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    update
+        requests 
+    set
+        comments=?,
+        employee_id=?,
+        request_duration_end=?,
+        request_duration_start=?,
+        requested_at=?,
+        requested_by=?,
+        resource_id=?,
+        status=?,
+        updated_at=? 
+    where
+        request_id=?
+2025-08-18 00:23:33 [http-nio-8080-exec-2] DEBUG org.hibernate.SQL -
+				
+    update
+        resources 
+    set
+        allocated_count=?,
+        comments=?,
+        resource_name=?,
+        resource_type=?,
+        total_count=?,
+        updated_at=? 
+    where
+        resource_id=?
+2025-08-18 00:49:23 [http-nio-8080-exec-7] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /auth/login
+2025-08-18 00:49:23 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Securing POST /auth/login
+2025-08-18 00:49:23 [http-nio-8080-exec-3] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter -
+				Set SecurityContextHolder to anonymous SecurityContext
+2025-08-18 00:49:23 [http-nio-8080-exec-3] DEBUG o.s.security.web.FilterChainProxy -
+				Secured POST /auth/login
+2025-08-18 00:49:23 [http-nio-8080-exec-3] INFO  c.c.r.controller.AuthController -
+				REST request to login user with email: deeps@gmail.com
+2025-08-18 00:49:23 [http-nio-8080-exec-3] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Attempting login for email: deeps@gmail.com
+2025-08-18 00:49:23 [http-nio-8080-exec-3] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:49:23 [http-nio-8080-exec-3] INFO  c.c.r.service.impl.AuthServiceImpl -
+				Successfully logged in user: deeps@gmail.com
+2025-08-18 00:49:23 [http-nio-8080-exec-6] DEBUG o.s.security.web.FilterChainProxy -
+				Securing OPTIONS /resources/available
+2025-08-18 00:49:23 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Securing GET /resources/available
+2025-08-18 00:49:23 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name,
+        u1_0.password,
+        u1_0.reporting_to,
+        u1_0.role,
+        u1_0.updated_at 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2025-08-18 00:49:23 [http-nio-8080-exec-10] DEBUG o.s.security.web.FilterChainProxy -
+				Secured GET /resources/available
+2025-08-18 00:49:23 [http-nio-8080-exec-10] INFO  c.c.r.controller.ResourceController -
+				REST request to get all available resources
+2025-08-18 00:49:23 [http-nio-8080-exec-10] INFO  c.c.r.s.impl.ResourceServiceImpl -
+				Fetching all available resources
+2025-08-18 00:49:23 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL -
+				
+    select
+        r1_0.resource_id,
+        r1_0.allocated_count,
+        r1_0.comments,
+        r1_0.created_at,
+        r1_0.resource_name,
+        r1_0.resource_type,
+        r1_0.total_count,
+        r1_0.updated_at 
+    from
+        resources r1_0 
+    where
+        r1_0.total_count>r1_0.allocated_count
